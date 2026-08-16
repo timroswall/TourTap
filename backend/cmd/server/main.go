@@ -129,7 +129,8 @@ func main() {
 	mux.Handle("PUT /api/groups/{groupID}/decline", http.StripPrefix("/api/", apiCfg.authMiddleware(http.HandlerFunc(apiCfg.handlerGroupsDecline))))
 	mux.Handle("POST /webhooks/payment", http.HandlerFunc(apiCfg.handlerPaymentWebhook))
 
-	mux.Handle("POST /api/users", http.StripPrefix("/api/", http.HandlerFunc(apiCfg.handlerUsersCreate)))
+	// TODO: create bootstrap for admin
+	// mux.Handle("POST /api/users", http.StripPrefix("/api/", http.HandlerFunc(apiCfg.handlerUsersCreate)))
 	mux.Handle("PUT /api/users", http.StripPrefix("/api/", http.HandlerFunc(apiCfg.handlerUsersUpdate)))
 	mux.Handle("POST /api/login", http.StripPrefix("/api/", http.HandlerFunc(apiCfg.handlerLogin)))
 	mux.Handle("POST /api/auth/refresh", http.StripPrefix("/api/", http.HandlerFunc(apiCfg.handlerRefresh)))
