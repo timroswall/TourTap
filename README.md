@@ -118,7 +118,6 @@ This project is in active development.
 
 ### Planned features
 
-- Complete JWT protection on the remaining endpoints.
 - Automatic Email Notifications.
 - PayPal integration.
 - Individual group detail page.
